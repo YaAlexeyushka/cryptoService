@@ -6,6 +6,7 @@
     <string name="app_name">CryptoTracker</string>
     <string name="crypto_name">Ethereum (ETH)</string>
     <string name="current_rate_empty">Текущий курс не загружен</string>
+    <string name="delta_label">Порог изменения (USD):</string>
     <string name="history_label">История котировок:</string>
     <string name="jpy_rate">JPY:</string>
     <string name="refresh_rate">Обновить курс</string>

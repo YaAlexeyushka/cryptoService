@@ -9,6 +9,7 @@ id btnRefresh
 id btnStopService
 id btnSubscribeToRate
 id labelCrypto
+id labelDelta
 id labelHistory
 id labelJpyRate
 id labelRubRate
@@ -17,6 +18,7 @@ id labelUsdRate
 id recyclerHistory
 id rootView
 id textDateTime
+id textDelta
 id textJpyRate
 id textRates
 id textRubRate
@@ -29,6 +31,7 @@ mipmap ic_launcher_round
 string app_name
 string crypto_name
 string current_rate_empty
+string delta_label
 string history_label
 string jpy_rate
 string refresh_rate

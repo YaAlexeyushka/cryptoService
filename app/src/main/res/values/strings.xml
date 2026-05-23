@@ -11,6 +11,7 @@
     <string name="subscribe">Отслеживать</string>
     <string name="stop_service">Остановить отслеживание</string>
     <string name="target_rate">Целевой курс (USD):</string>
+    <string name="delta_label">Порог изменения (USD):</string>
     <string name="history_label">История котировок:</string>
     <string name="service_stopped">Отслеживание остановлено</string>
 </resources>

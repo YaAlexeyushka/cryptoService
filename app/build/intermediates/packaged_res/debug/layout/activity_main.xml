@@ -92,7 +92,7 @@
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:text="@string/target_rate"
-        android:textAppearance="@style/TextAppearance.AppCompat.Large"
+        android:textAppearance="@style/TextAppearance.AppCompat.Medium"
         app:layout_constraintBottom_toBottomOf="@id/textTargetRate"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toTopOf="@id/textTargetRate" />
@@ -110,6 +110,29 @@
         app:layout_constraintStart_toEndOf="@id/labelTargetRate"
         app:layout_constraintTop_toBottomOf="@id/btnRefresh" />
 
+    <TextView
+        android:id="@+id/labelDelta"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/delta_label"
+        android:textAppearance="@style/TextAppearance.AppCompat.Medium"
+        app:layout_constraintBottom_toBottomOf="@id/textDelta"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="@id/textDelta" />
+
+    <EditText
+        android:id="@+id/textDelta"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="8dp"
+        android:layout_marginTop="4dp"
+        android:gravity="center"
+        android:hint="10.00"
+        android:inputType="numberDecimal"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@id/labelDelta"
+        app:layout_constraintTop_toBottomOf="@id/textTargetRate" />
+
     <Button
         android:id="@+id/btnSubscribeToRate"
         android:layout_width="0dp"
@@ -118,7 +141,7 @@
         android:text="@string/subscribe"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toBottomOf="@id/textTargetRate" />
+        app:layout_constraintTop_toBottomOf="@id/textDelta" />
 
     <Button
         android:id="@+id/btnStopService"

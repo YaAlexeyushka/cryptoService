@@ -1,9 +1,9 @@
 -- Merging decision tree log ---
 manifest
-ADDED from C:\petrushin\cryptoService\app\src\main\AndroidManifest.xml:2:1-29:12
-INJECTED from C:\petrushin\cryptoService\app\src\main\AndroidManifest.xml:2:1-29:12
-INJECTED from C:\petrushin\cryptoService\app\src\main\AndroidManifest.xml:2:1-29:12
-INJECTED from C:\petrushin\cryptoService\app\src\main\AndroidManifest.xml:2:1-29:12
+ADDED from C:\petrushin\cryptoService\app\src\main\AndroidManifest.xml:2:1-30:12
+INJECTED from C:\petrushin\cryptoService\app\src\main\AndroidManifest.xml:2:1-30:12
+INJECTED from C:\petrushin\cryptoService\app\src\main\AndroidManifest.xml:2:1-30:12
+INJECTED from C:\petrushin\cryptoService\app\src\main\AndroidManifest.xml:2:1-30:12
 MERGED from [com.google.android.material:material:1.11.0] C:\Users\Alex\.gradle\caches\transforms-3\fcbc5d16c187e197fa242b722ddc8c8e\transformed\material-1.11.0\AndroidManifest.xml:17:1-24:12
 MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] C:\Users\Alex\.gradle\caches\transforms-3\0e550df2fa61053f1941b07cd6f157b4\transformed\constraintlayout-2.1.4\AndroidManifest.xml:2:1-11:12
 MERGED from [androidx.appcompat:appcompat-resources:1.6.1] C:\Users\Alex\.gradle\caches\transforms-3\3e12dc78bff8e4a706493c9e795b8073\transformed\jetified-appcompat-resources-1.6.1\AndroidManifest.xml:17:1-22:12
@@ -65,13 +65,17 @@ uses-permission#android.permission.FOREGROUND_SERVICE
 ADDED from C:\petrushin\cryptoService\app\src\main\AndroidManifest.xml:5:5-77
 	android:name
 		ADDED from C:\petrushin\cryptoService\app\src\main\AndroidManifest.xml:5:22-74
-uses-permission#android.permission.POST_NOTIFICATIONS
-ADDED from C:\petrushin\cryptoService\app\src\main\AndroidManifest.xml:6:5-77
+uses-permission#android.permission.FOREGROUND_SERVICE_DATA_SYNC
+ADDED from C:\petrushin\cryptoService\app\src\main\AndroidManifest.xml:6:5-87
 	android:name
-		ADDED from C:\petrushin\cryptoService\app\src\main\AndroidManifest.xml:6:22-74
+		ADDED from C:\petrushin\cryptoService\app\src\main\AndroidManifest.xml:6:22-84
+uses-permission#android.permission.POST_NOTIFICATIONS
+ADDED from C:\petrushin\cryptoService\app\src\main\AndroidManifest.xml:7:5-77
+	android:name
+		ADDED from C:\petrushin\cryptoService\app\src\main\AndroidManifest.xml:7:22-74
 application
-ADDED from C:\petrushin\cryptoService\app\src\main\AndroidManifest.xml:8:5-27:19
-INJECTED from C:\petrushin\cryptoService\app\src\main\AndroidManifest.xml:8:5-27:19
+ADDED from C:\petrushin\cryptoService\app\src\main\AndroidManifest.xml:9:5-28:19
+INJECTED from C:\petrushin\cryptoService\app\src\main\AndroidManifest.xml:9:5-28:19
 MERGED from [com.google.android.material:material:1.11.0] C:\Users\Alex\.gradle\caches\transforms-3\fcbc5d16c187e197fa242b722ddc8c8e\transformed\material-1.11.0\AndroidManifest.xml:22:5-20
 MERGED from [com.google.android.material:material:1.11.0] C:\Users\Alex\.gradle\caches\transforms-3\fcbc5d16c187e197fa242b722ddc8c8e\transformed\material-1.11.0\AndroidManifest.xml:22:5-20
 MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] C:\Users\Alex\.gradle\caches\transforms-3\0e550df2fa61053f1941b07cd6f157b4\transformed\constraintlayout-2.1.4\AndroidManifest.xml:9:5-20
@@ -93,41 +97,41 @@ MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\Alex\.gradle\cache
 	android:appComponentFactory
 		ADDED from [androidx.core:core:1.12.0] C:\Users\Alex\.gradle\caches\transforms-3\808f25e33273cf777e1c687f415f5885\transformed\core-1.12.0\AndroidManifest.xml:28:18-86
 	android:supportsRtl
-		ADDED from C:\petrushin\cryptoService\app\src\main\AndroidManifest.xml:13:9-35
+		ADDED from C:\petrushin\cryptoService\app\src\main\AndroidManifest.xml:14:9-35
 	android:label
-		ADDED from C:\petrushin\cryptoService\app\src\main\AndroidManifest.xml:11:9-41
+		ADDED from C:\petrushin\cryptoService\app\src\main\AndroidManifest.xml:12:9-41
 	android:roundIcon
-		ADDED from C:\petrushin\cryptoService\app\src\main\AndroidManifest.xml:12:9-54
+		ADDED from C:\petrushin\cryptoService\app\src\main\AndroidManifest.xml:13:9-54
 	android:icon
-		ADDED from C:\petrushin\cryptoService\app\src\main\AndroidManifest.xml:10:9-43
+		ADDED from C:\petrushin\cryptoService\app\src\main\AndroidManifest.xml:11:9-43
 	android:allowBackup
-		ADDED from C:\petrushin\cryptoService\app\src\main\AndroidManifest.xml:9:9-35
+		ADDED from C:\petrushin\cryptoService\app\src\main\AndroidManifest.xml:10:9-35
 	android:theme
-		ADDED from C:\petrushin\cryptoService\app\src\main\AndroidManifest.xml:14:9-40
+		ADDED from C:\petrushin\cryptoService\app\src\main\AndroidManifest.xml:15:9-40
 activity#ru.samsung.itacademy.mdev.getusdrate.MainActivity
-ADDED from C:\petrushin\cryptoService\app\src\main\AndroidManifest.xml:15:9-22:20
+ADDED from C:\petrushin\cryptoService\app\src\main\AndroidManifest.xml:16:9-23:20
 	android:exported
-		ADDED from C:\petrushin\cryptoService\app\src\main\AndroidManifest.xml:17:13-36
+		ADDED from C:\petrushin\cryptoService\app\src\main\AndroidManifest.xml:18:13-36
 	android:name
-		ADDED from C:\petrushin\cryptoService\app\src\main\AndroidManifest.xml:16:13-41
+		ADDED from C:\petrushin\cryptoService\app\src\main\AndroidManifest.xml:17:13-41
 intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
-ADDED from C:\petrushin\cryptoService\app\src\main\AndroidManifest.xml:18:13-21:29
+ADDED from C:\petrushin\cryptoService\app\src\main\AndroidManifest.xml:19:13-22:29
 action#android.intent.action.MAIN
-ADDED from C:\petrushin\cryptoService\app\src\main\AndroidManifest.xml:19:17-69
+ADDED from C:\petrushin\cryptoService\app\src\main\AndroidManifest.xml:20:17-69
 	android:name
-		ADDED from C:\petrushin\cryptoService\app\src\main\AndroidManifest.xml:19:25-66
+		ADDED from C:\petrushin\cryptoService\app\src\main\AndroidManifest.xml:20:25-66
 category#android.intent.category.LAUNCHER
-ADDED from C:\petrushin\cryptoService\app\src\main\AndroidManifest.xml:20:17-77
+ADDED from C:\petrushin\cryptoService\app\src\main\AndroidManifest.xml:21:17-77
 	android:name
-		ADDED from C:\petrushin\cryptoService\app\src\main\AndroidManifest.xml:20:27-74
+		ADDED from C:\petrushin\cryptoService\app\src\main\AndroidManifest.xml:21:27-74
 service#ru.samsung.itacademy.mdev.getusdrate.RateCheckService
-ADDED from C:\petrushin\cryptoService\app\src\main\AndroidManifest.xml:23:9-26:40
+ADDED from C:\petrushin\cryptoService\app\src\main\AndroidManifest.xml:24:9-27:40
 	android:exported
-		ADDED from C:\petrushin\cryptoService\app\src\main\AndroidManifest.xml:26:13-37
+		ADDED from C:\petrushin\cryptoService\app\src\main\AndroidManifest.xml:27:13-37
 	android:foregroundServiceType
-		ADDED from C:\petrushin\cryptoService\app\src\main\AndroidManifest.xml:25:13-53
+		ADDED from C:\petrushin\cryptoService\app\src\main\AndroidManifest.xml:26:13-53
 	android:name
-		ADDED from C:\petrushin\cryptoService\app\src\main\AndroidManifest.xml:24:13-45
+		ADDED from C:\petrushin\cryptoService\app\src\main\AndroidManifest.xml:25:13-45
 uses-sdk
 INJECTED from C:\petrushin\cryptoService\app\src\main\AndroidManifest.xml reason: use-sdk injection requested
 INJECTED from C:\petrushin\cryptoService\app\src\main\AndroidManifest.xml

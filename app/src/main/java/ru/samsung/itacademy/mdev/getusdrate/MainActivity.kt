@@ -22,6 +22,7 @@ class MainActivity : AppCompatActivity() {
     lateinit var textRateJpy: TextView
     lateinit var textRateRub: TextView
     lateinit var textTargetRate: EditText
+    lateinit var textDelta: EditText
     lateinit var rootView: View
     lateinit var recyclerHistory: RecyclerView
     val historyAdapter = RateHistoryAdapter()
@@ -77,6 +78,7 @@ class MainActivity : AppCompatActivity() {
         textRateJpy = findViewById(R.id.textJpyRate)
         textRateRub = findViewById(R.id.textRubRate)
         textTargetRate = findViewById(R.id.textTargetRate)
+        textDelta = findViewById(R.id.textDelta)
         rootView = findViewById(R.id.rootView)
 
         recyclerHistory = findViewById(R.id.recyclerHistory)
@@ -89,11 +91,12 @@ class MainActivity : AppCompatActivity() {
 
         findViewById<Button>(R.id.btnSubscribeToRate).setOnClickListener {
             val targetRate = textTargetRate.text.toString()
+            val delta = textDelta.text.toString()
             val startRate = viewModel.usdRate.value
 
             if (targetRate.isNotEmpty() && startRate?.isNotEmpty() == true) {
                 RateCheckService.stopService(this)
-                RateCheckService.startService(this, startRate, targetRate)
+                RateCheckService.startService(this, startRate, targetRate, delta)
             } else if (targetRate.isEmpty()) {
                 Snackbar.make(rootView, R.string.target_rate_empty, Snackbar.LENGTH_SHORT).show()
             } else if (startRate.isNullOrEmpty()) {

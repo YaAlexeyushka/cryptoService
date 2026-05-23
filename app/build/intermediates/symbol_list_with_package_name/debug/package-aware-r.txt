@@ -3314,6 +3314,7 @@ id item_touch_helper_previous_elevation
 id jumpToEnd
 id jumpToStart
 id labelCrypto
+id labelDelta
 id labelHistory
 id labelJpyRate
 id labelRubRate
@@ -3536,6 +3537,7 @@ id tag_window_insets_animation_callback
 id text
 id text2
 id textDateTime
+id textDelta
 id textEnd
 id textJpyRate
 id textRates
@@ -3841,6 +3843,7 @@ string character_counter_pattern
 string clear_text_end_icon_content_description
 string crypto_name
 string current_rate_empty
+string delta_label
 string error_a11y_label
 string error_icon_content_description
 string exposed_dropdown_menu_content_description
