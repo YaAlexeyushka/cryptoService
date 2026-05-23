@@ -1,0 +1,66 @@
+[
+    {
+        "merged": "ru.samsung.itacademy.mdev.getusdrate.app-merged_res-35:/drawable_ic_launcher_background.xml.flat",
+        "source": "ru.samsung.itacademy.mdev.getusdrate.app-main-37:/drawable/ic_launcher_background.xml"
+    },
+    {
+        "merged": "ru.samsung.itacademy.mdev.getusdrate.app-merged_res-35:/mipmap-xxhdpi_ic_launcher_round.png.flat",
+        "source": "ru.samsung.itacademy.mdev.getusdrate.app-main-37:/mipmap-xxhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "ru.samsung.itacademy.mdev.getusdrate.app-merged_res-35:/mipmap-mdpi_ic_launcher_round.png.flat",
+        "source": "ru.samsung.itacademy.mdev.getusdrate.app-main-37:/mipmap-mdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "ru.samsung.itacademy.mdev.getusdrate.app-merged_res-35:/mipmap-mdpi_ic_launcher.png.flat",
+        "source": "ru.samsung.itacademy.mdev.getusdrate.app-main-37:/mipmap-mdpi/ic_launcher.png"
+    },
+    {
+        "merged": "ru.samsung.itacademy.mdev.getusdrate.app-merged_res-35:/mipmap-hdpi_ic_launcher.png.flat",
+        "source": "ru.samsung.itacademy.mdev.getusdrate.app-main-37:/mipmap-hdpi/ic_launcher.png"
+    },
+    {
+        "merged": "ru.samsung.itacademy.mdev.getusdrate.app-merged_res-35:/mipmap-xxxhdpi_ic_launcher_round.png.flat",
+        "source": "ru.samsung.itacademy.mdev.getusdrate.app-main-37:/mipmap-xxxhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "ru.samsung.itacademy.mdev.getusdrate.app-merged_res-35:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "ru.samsung.itacademy.mdev.getusdrate.app-main-37:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "ru.samsung.itacademy.mdev.getusdrate.app-merged_res-35:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "ru.samsung.itacademy.mdev.getusdrate.app-main-37:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "ru.samsung.itacademy.mdev.getusdrate.app-merged_res-35:/layout_item_rate_history.xml.flat",
+        "source": "ru.samsung.itacademy.mdev.getusdrate.app-main-37:/layout/item_rate_history.xml"
+    },
+    {
+        "merged": "ru.samsung.itacademy.mdev.getusdrate.app-merged_res-35:/mipmap-hdpi_ic_launcher_round.png.flat",
+        "source": "ru.samsung.itacademy.mdev.getusdrate.app-main-37:/mipmap-hdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "ru.samsung.itacademy.mdev.getusdrate.app-merged_res-35:/mipmap-xxhdpi_ic_launcher.png.flat",
+        "source": "ru.samsung.itacademy.mdev.getusdrate.app-main-37:/mipmap-xxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "ru.samsung.itacademy.mdev.getusdrate.app-merged_res-35:/drawable-v24_ic_launcher_foreground.xml.flat",
+        "source": "ru.samsung.itacademy.mdev.getusdrate.app-main-37:/drawable-v24/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "ru.samsung.itacademy.mdev.getusdrate.app-merged_res-35:/layout_activity_main.xml.flat",
+        "source": "ru.samsung.itacademy.mdev.getusdrate.app-main-37:/layout/activity_main.xml"
+    },
+    {
+        "merged": "ru.samsung.itacademy.mdev.getusdrate.app-merged_res-35:/mipmap-xxxhdpi_ic_launcher.png.flat",
+        "source": "ru.samsung.itacademy.mdev.getusdrate.app-main-37:/mipmap-xxxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "ru.samsung.itacademy.mdev.getusdrate.app-merged_res-35:/mipmap-xhdpi_ic_launcher_round.png.flat",
+        "source": "ru.samsung.itacademy.mdev.getusdrate.app-main-37:/mipmap-xhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "ru.samsung.itacademy.mdev.getusdrate.app-merged_res-35:/mipmap-xhdpi_ic_launcher.png.flat",
+        "source": "ru.samsung.itacademy.mdev.getusdrate.app-main-37:/mipmap-xhdpi/ic_launcher.png"
+    }
+]

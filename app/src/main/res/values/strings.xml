@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CryptoTracker</string>
+    <string name="crypto_name">Ethereum (ETH)</string>
+    <string name="refresh_rate">Обновить курс</string>
+    <string name="usd_rate">USD:</string>
+    <string name="jpy_rate">JPY:</string>
+    <string name="rub_rate">RUB:</string>
+    <string name="target_rate_empty">Введите целевой курс</string>
+    <string name="current_rate_empty">Текущий курс не загружен</string>
+    <string name="subscribe">Отслеживать</string>
+    <string name="stop_service">Остановить отслеживание</string>
+    <string name="target_rate">Целевой курс (USD):</string>
+    <string name="history_label">История котировок:</string>
+    <string name="service_stopped">Отслеживание остановлено</string>
+</resources>
